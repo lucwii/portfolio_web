@@ -5,6 +5,7 @@ import { ThemeProvider } from "./components/ThemeProvider";
 import HeroSection from "./components/HeroSection";
 import Projects from "./components/Projects";
 import { RevealLinks } from "./components/Links";
+import Resume from "./components/Resume";
 import Contact from "./components/Contact";
 
 export const metadata: Metadata = {
@@ -29,6 +30,7 @@ export default function RootLayout({
         <Header />
         <HeroSection />
         <Projects />
+        <Resume />
         <Contact />
         </ThemeProvider>
       </body>

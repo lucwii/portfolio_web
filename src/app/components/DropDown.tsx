@@ -39,6 +39,7 @@ const DropDown = ({className}: DropDownProps) => {
       >
         <NavOption setOpen={setOpen} text="About Me" href="#aboutme" />
         <NavOption setOpen={setOpen} text="Projects" href="#projects" />
+        <NavOption setOpen={setOpen} text="Resume" href="#resume" />
         <NavOption setOpen={setOpen} text="Contact" href="#contact" />
         {/* <div className="border-t border-border my-2"></div>
         <ContactOption setOpen={setOpen} text="Contact Me" /> */}
